@@ -34,3 +34,15 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+
+## Vercel TMDB Code
+
+It is essential to have your own API key from The Movie Database
+
+1. Make a file named .env.local in root file
+2. Paste your key aligned with the example in .env.example
+
+In order to receive API key, you have to register here-> [TMDB site](https://www.themoviedb.org)
+
+Also if you are reading this, consider to look out for [this video](https://www.youtube.com/watch?v=dQw4w9WgXcQ&list=PLZiJGxassb86fJFn4xc0sh8n66-a09Pwd&index=1)
