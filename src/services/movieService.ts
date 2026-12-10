@@ -1,6 +1,10 @@
+
 import type { MovieResponse } from '@/types/movie'
 
-export async function getMovies(): Promise<MovieResponse> {
+export async function getMovies(
+  query: string,
+  page: number,
+): Promise<MovieResponse> {
   const apiKey = process.env.TMDB_API_KEY
 
   if (!apiKey) {
@@ -9,10 +13,10 @@ export async function getMovies(): Promise<MovieResponse> {
 
   const url = new URL('https://api.themoviedb.org/3/search/movie')
 
-  url.searchParams.set('query', 'return')
+  url.searchParams.set('query', query)
   url.searchParams.set('api_key', apiKey)
   url.searchParams.set('language', 'en-US')
-  url.searchParams.set('page', '1')
+  url.searchParams.set('page', String(page))
 
   const response = await fetch(url.toString(), {
     cache: 'no-store',
