@@ -102,7 +102,11 @@ export default function MovieList() {
         setData(result)
       } catch (err) {
         if (err instanceof Error && err.name !== 'AbortError') {
-          setError(err.message)
+          setError(
+            !navigator.onLine
+              ? 'No internet connection. Please check your connection and try again.'
+              : 'Something went wrong. Please try again.',
+          )
         }
       } finally {
         if (!controller.signal.aborted) {
