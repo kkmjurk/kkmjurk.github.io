@@ -10,7 +10,7 @@ export default function Loading() {
                 minHeight: '300px',
             }}
         >
-            <Spin size="large" tip="Loading movies..." />
+            <Spin size="large" description="Loading movies..." />
         </div>
     )
 }

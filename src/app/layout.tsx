@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { Inter } from 'next/font/google'
 import { AntdRegistry } from '@ant-design/nextjs-registry'
+import { GenreProvider } from '@/context/GenreContext'
 import './globals.css'
 
 const inter = Inter({
@@ -17,7 +18,9 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
   return (
     <html lang="en">
       <body className={inter.className}>
-        <AntdRegistry>{children}</AntdRegistry>
+        <AntdRegistry>
+          <GenreProvider>{children}</GenreProvider>
+        </AntdRegistry>
       </body>
     </html>
   )

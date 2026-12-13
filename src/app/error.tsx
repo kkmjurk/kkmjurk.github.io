@@ -22,7 +22,7 @@ export default function Error({ error, reset }: ErrorProps) {
         <Alert
           type="error"
           showIcon
-          message="Something went wrong"
+          title="Something went wrong"
           description="Unable to load movies. Please check your internet connection and try again."
           action={
             <Button size="small" danger onClick={reset}>
